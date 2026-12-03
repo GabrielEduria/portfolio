@@ -47,15 +47,15 @@ const bio = [
 const Bio = () => {
     return (
       <div className="p-3">
-        <h2 className="text-2xl font-bold mb-3 ">Bio</h2>
+        <h2 className="text-xl font-bold mb-3">Bio</h2>
               {bio.map((info, index) => {
                 return( 
                   <div 
                     key={index} 
                     className="flex items-baseline gap-2 sm:gap-4 pb-3 leading-7"
                   >
-                    <p className="text-lg font-bold">{info.year}</p>
-                    <p className="text-base">{info.description}</p>
+                    <p className="text-base font-bold">{info.year}</p>
+                    <p className="text-sm">{info.description}</p>
                   </div>
                 )
               })}

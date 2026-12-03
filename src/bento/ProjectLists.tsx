@@ -11,7 +11,7 @@ const ProjectLists = React.memo(() => {
   return (
     <div className="p-3 overflow-hidden max-w-full">
       <div className="flex justify-between items-center -z-5">
-        <h2 className="text-2xl font-bold mb-3.5">Projects</h2>
+        <h2 className="text-xl font-bold mb-3.5">Projects</h2>
         <Link
           to="/projects"
           className="transition transform duration-200 hover:scale-105 pb-3"
@@ -40,15 +40,15 @@ const ProjectLists = React.memo(() => {
           >
             <Link to={`/projects/${card.slug}`} className="p-3 py-2 flex flex-col justify-between h-full">
             <div className="flex justify-between items-center gap-2 pb-1">
-              <h3 className="font-bold text-base sm:text-lg truncate">{card.title}</h3>
+              <h3 className="font-bold text-sm sm:text-base truncate">{card.title}</h3>
               <p className="font-semibold text-gray-500 dark:border-gray-600 dark:text-gray-300">{card.year}</p>
             </div>
             <div className="flex flex-col mt-auto overflow-hidden">
               <p className="text-gray-700 text-wrap leading-relaxed 
-              text-sm md:text-base dark:border-gray-600 dark:text-gray-300 pb-1">
+              text-xs md:text-sm dark:border-gray-600 dark:text-gray-300 pb-1">
                 {card.shortDescription}
               </p>
-              <div className="flex flex-wrap gap-2 text-sm md:text-base">
+              <div className="flex flex-wrap gap-2 text-xs md:text-sm">
                 {card.tags.map((tag, i) => (
                   <Tag key={i}>{tag}</Tag>
                 ))}

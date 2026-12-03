@@ -32,7 +32,7 @@ const Lightbox = ({ images, index, title, onClose, onChange }) => {
     return () => window.removeEventListener("keydown", onKey);
   });
 
-  const navButton = "absolute top-1/2 -translate-y-1/2 text-white text-2xl p-4 cursor-pointer hover:scale-110 transition";
+  const navButton = "absolute top-1/2 -translate-y-1/2 text-white text-xl p-4 cursor-pointer hover:scale-110 transition";
 
   return (
     <div
@@ -41,7 +41,7 @@ const Lightbox = ({ images, index, title, onClose, onChange }) => {
       role="dialog"
       aria-modal="true"
     >
-      <button type="button" aria-label="Close" className="absolute top-4 right-4 text-white text-2xl p-2 cursor-pointer" onClick={onClose}>
+      <button type="button" aria-label="Close" className="absolute top-4 right-4 text-white text-xl p-2 cursor-pointer" onClick={onClose}>
         <i className="fa-solid fa-xmark" />
       </button>
       {hasMany && (
@@ -61,7 +61,7 @@ const Lightbox = ({ images, index, title, onClose, onChange }) => {
         </button>
       )}
       {hasMany && (
-        <span className="absolute bottom-4 text-sm text-white/70">
+        <span className="absolute bottom-4 text-xs text-white/70">
           {index + 1} / {images.length}
         </span>
       )}
@@ -88,7 +88,7 @@ const ProjectDetail = () => {
         <PageBackground />
         <NavBar />
         <div className="max-w-[880px] mx-auto p-6 text-center pt-20">
-          <h2 className="text-3xl font-bold mb-3">Project not found</h2>
+          <h2 className="text-2xl font-bold mb-3">Project not found</h2>
           <p className="text-gray-500 mb-6">The project you're looking for doesn't exist or has moved.</p>
           <Link to="/projects" className="font-semibold underline">Back to all projects</Link>
         </div>
@@ -112,7 +112,7 @@ const ProjectDetail = () => {
         <article className="w-full max-w-[880px] mx-auto p-6">
           <Link
             to={category ? `/projects?category=${category.id}` : "/projects"}
-            className="inline-flex items-center text-sm text-gray-500 hover:text-current transition mb-6"
+            className="inline-flex items-center text-xs text-gray-500 hover:text-current transition mb-6"
           >
             <i className="fa-solid fa-arrow-left mr-2" />
             {category ? category.label : "All projects"}
@@ -120,15 +120,15 @@ const ProjectDetail = () => {
 
           <header className="mb-6">
             <div className="flex flex-wrap items-baseline justify-between gap-2">
-              <h2 className="text-3xl sm:text-5xl font-bold">{project.title}</h2>
-              <span className="text-lg font-semibold text-gray-500">{project.year}</span>
+              <h2 className="text-2xl sm:text-4xl font-bold">{project.title}</h2>
+              <span className="text-base font-semibold text-gray-500">{project.year}</span>
             </div>
             {category && (
-              <span className="inline-flex items-center gap-2 mt-2 text-xs uppercase tracking-wide text-gray-500">
+              <span className="inline-flex items-center gap-2 mt-2 text-[11px] uppercase tracking-wide text-gray-500">
                 <i className={category.icon} /> {category.label}
               </span>
             )}
-            <p className="mt-3 text-lg text-gray-700 dark:text-gray-300">{project.shortDescription}</p>
+            <p className="mt-3 text-base text-gray-700 dark:text-gray-300">{project.shortDescription}</p>
 
             {(project.live || project.url) && (
               <div className="flex gap-3 mt-4">
@@ -187,11 +187,11 @@ const ProjectDetail = () => {
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-10">
             <section className="md:col-span-2">
-              <h3 className="text-xl font-bold mb-2">About the project</h3>
-              <p className="leading-relaxed text-gray-700 dark:text-gray-300">{project.fullDescription}</p>
+              <h3 className="text-lg font-bold mb-2">About the project</h3>
+              <p className="text-sm leading-relaxed text-gray-700 dark:text-gray-300">{project.fullDescription}</p>
             </section>
             <section>
-              <h3 className="text-xl font-bold mb-2">Tech stack</h3>
+              <h3 className="text-lg font-bold mb-2">Tech stack</h3>
               <div className="flex flex-wrap gap-2">
                 {project.tags.map((tag) => (
                   <Tag key={tag}>{tag}</Tag>
@@ -200,7 +200,7 @@ const ProjectDetail = () => {
             </section>
           </div>
 
-          <nav className="flex justify-between gap-4 border-t border-gray-300 dark:border-gray-700 pt-6 text-sm">
+          <nav className="flex justify-between gap-4 border-t border-gray-300 dark:border-gray-700 pt-6 text-xs">
             <Link to={`/projects/${prevProject.slug}`} className="flex flex-col hover:opacity-70 transition min-w-0">
               <span className="text-gray-500"><i className="fa-solid fa-arrow-left mr-2" />Previous</span>
               <span className="font-semibold truncate">{prevProject.title}</span>

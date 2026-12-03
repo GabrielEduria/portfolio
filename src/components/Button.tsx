@@ -13,7 +13,7 @@ const Button = ({ children, href, onClick }: ButtonProps) => {
   const commonClasses = `
     font-semibold cursor-pointer
     rounded-lg inline-flex items-center text-nowrap
-    px-2.5 sm:px-10 py-1.5 text-[10px] md:text-[12px]  w-fit
+    px-2.5 sm:px-8 py-1.5 text-[9px] md:text-[11px]  w-fit
     transition transform duration-200 hover:scale-105 z-9
     backdrop-filter backdrop-blur-sm bg-opacity-80 p-1
     

@@ -5,10 +5,10 @@ const Resume = () => {
   return (
       <div className="p-3 h-full flex flex-col">
         <div className="flex justify-between">
-            <h2 className="text-2xl font-bold pb-3 sm:pb-4">
+            <h2 className="text-xl font-bold pb-3 sm:pb-4">
               Resume
             </h2>
-            <Link to="/resume" className="pt-1.5 transition transform duration-200 hover:scale-105">
+            <Link to="/resume" className="pt-1 text-sm transition transform duration-200 hover:scale-105">
                 View 
                 <i className="fa-solid fa-arrow-right  ml-2 "/> 
             </Link>        

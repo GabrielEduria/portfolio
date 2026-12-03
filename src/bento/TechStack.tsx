@@ -2,10 +2,10 @@ import { Tag } from "../components"
 const TechStack = () => {
     return (
         <div className="p-3">
-            <h2 className="text-2xl font-bold mb-2">Tech Stack</h2>
+            <h2 className="text-xl font-bold mb-2">Tech Stack</h2>
 
             <div className="pb-2">
-                <p className="font-bold pb-2">Frontend</p>
+                <p className="font-bold pb-2 text-sm">Frontend</p>
                    <div className="flex flex-wrap gap-3">                  
                     <Tag>JavaScript</Tag>
                     <Tag>TypeScript</Tag>
@@ -16,7 +16,7 @@ const TechStack = () => {
             </div>
 
             <div className="pb-2">
-            <p className="font-bold pb-2">Backend</p>
+            <p className="font-bold pb-2 text-sm">Backend</p>
                    <div className="flex flex-wrap gap-3">
                     <Tag>Node.js</Tag>
                     <Tag>PHP</Tag>
@@ -26,7 +26,7 @@ const TechStack = () => {
             </div>
            
            <div className="pb-2">
-            <p className="font-bold pb-2">AI & Data</p>
+            <p className="font-bold pb-2 text-sm">AI & Data</p>
                    <div className="flex flex-wrap gap-3">
                     <Tag>LLM integration</Tag>
                     <Tag>Gemini API</Tag>
@@ -38,7 +38,7 @@ const TechStack = () => {
             </div>
 
            <div>
-            <p className="font-bold pb-2">Automation</p>
+            <p className="font-bold pb-2 text-sm">Automation</p>
                    <div className="flex flex-wrap gap-3">
                     <Tag>n8n</Tag>
                     <Tag>Webhooks</Tag>

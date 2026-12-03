@@ -53,7 +53,7 @@ const Projects = () => {
                     type="button"
                     onClick={() => selectCategory(filter.id)}
                     aria-pressed={isActive}
-                    className={`flex items-center gap-2 whitespace-nowrap rounded-lg px-3 py-2 text-sm font-semibold
+                    className={`flex items-center gap-2 whitespace-nowrap rounded-lg px-3 py-2 text-xs font-semibold
                       cursor-pointer transition duration-200 border
                       ${isActive
                         ? "bg-neutral-900 text-white border-neutral-900 dark:bg-white dark:text-black dark:border-white"
@@ -61,7 +61,7 @@ const Projects = () => {
                   >
                     <i className={`${filter.icon} w-4 text-center`} />
                     <span className="flex-1 text-left">{filter.label}</span>
-                    <span className={`text-xs ${isActive ? "opacity-80" : "text-gray-500"}`}>
+                    <span className={`text-[11px] ${isActive ? "opacity-80" : "text-gray-500"}`}>
                       {countFor(filter.id)}
                     </span>
                   </button>
@@ -73,7 +73,7 @@ const Projects = () => {
           <div className="flex-1 min-w-0">
             {visibleProjects.length === 0 ? (
               <div className="rounded-2xl border border-dashed border-gray-300 dark:border-gray-700 p-10 text-center text-gray-500">
-                <i className="fa-solid fa-hourglass-half text-2xl mb-3" />
+                <i className="fa-solid fa-hourglass-half text-xl mb-3" />
                 <p>Nothing here yet. Projects in this category are coming soon.</p>
               </div>
             ) : (
@@ -96,21 +96,21 @@ const Projects = () => {
 
                     <div className="flex flex-col pt-2 flex-grow">
                       <div className="flex justify-between items-center gap-2">
-                        <h2 className="font-bold text-lg sm:text-xl text-wrap">{card.title}</h2>
-                        <span className="text-sm font-semibold text-gray-500">{card.year}</span>
+                        <h2 className="font-bold text-base sm:text-lg text-wrap">{card.title}</h2>
+                        <span className="text-xs font-semibold text-gray-500">{card.year}</span>
                       </div>
-                      <span className="text-xs uppercase tracking-wide text-gray-500 mb-1">
+                      <span className="text-[11px] uppercase tracking-wide text-gray-500 mb-1">
                         {categoryLabel(card.category)}
                       </span>
-                      <p className="text-gray-700 text-sm dark:text-gray-300 leading-relaxed mb-3">
+                      <p className="text-gray-700 text-xs dark:text-gray-300 leading-relaxed mb-3">
                         {card.shortDescription}
                       </p>
-                      <div className="flex flex-wrap gap-2 text-sm mb-3">
+                      <div className="flex flex-wrap gap-2 text-xs mb-3">
                         {card.tags.map((tag) => (
                           <Tag key={tag}>{tag}</Tag>
                         ))}
                       </div>
-                      <span className="mt-auto text-sm font-semibold inline-flex items-center">
+                      <span className="mt-auto text-xs font-semibold inline-flex items-center">
                         View project
                         <i className="fa-solid fa-arrow-right ml-2 transition-transform duration-200 group-hover:translate-x-1" />
                       </span>
