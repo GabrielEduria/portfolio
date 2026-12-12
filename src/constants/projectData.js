@@ -52,6 +52,22 @@ export const projectCards = [
     live: null
   },
   {
+    title: "Arm Wrestling Bracket",
+    slug: "arm-wrestling-bracket",
+    category: "web",
+    year: "2026",
+    image: "/images/Armwrestling-Tournament-Bracketing-pic1.png",
+    gallery: [
+      "/images/Armwrestling-Tournament-Bracketing-pic1.png",
+      "/images/Armwrestling-Tournament-Bracketing-pic2.png",
+      "/images/Armwrestling-Tournament-Bracketing-pic3.png"
+    ],
+    shortDescription: "An offline-first double-elimination bracket app that runs arm wrestling events from a phone or laptop, with live sync across organizers.",
+    fullDescription: "Organizers check players in, and the app draws round 1 and builds each later round from the results. Players with no losses meet each other, players with one loss meet each other, and rematches are avoided. A \"Now calling\" banner shows who pulls next. Organizers can swap pairings within a bracket, mark no-shows, disqualify players, undo results, and let late arrivals join in rounds 1 and 2. A bracket diagram shows the flow round by round. At the end it ranks everyone from the Grand Final down and makes certificates. Several laptops can run one event: each keeps working without internet and syncs when it reconnects, and only signed-in organizers can edit. Covered by 151 automated tests, including random-play simulations of divisions with 2 to 64 players. Built for our year-ender arm wrestling event and used live to run it, where it made the whole tournament flow far easier to manage.",
+    tags: ["React", "Vite", "Tailwind CSS", "Firebase Auth", "Firestore", "IndexedDB", "Service Worker", "jsPDF", "Vitest", "Vercel"],
+    live: "https://armwrestling-tournament-bracketing.vercel.app/"
+  },
+  {
     title: "EN-Construction",
     slug: "en-construction",
     category: "web",
