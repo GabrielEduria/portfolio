@@ -16,6 +16,19 @@ export const projectCategories = [
 
 export const projectCards = [
   {
+    title: "Invoice Reader",
+    slug: "invoice-reader",
+    category: "ai",
+    year: "2026",
+    image: "/images/invoice-reader.png",
+    gallery: ["/images/invoice-reader.png"],
+    video: "/videos/invoice-reader-demo.mp4",
+    shortDescription: "An n8n workflow where Gemini reads supplier invoices, flags price increases, and the owner approves before anything is saved",
+    fullDescription: "The owner uploads a supplier invoice as a PDF or photo. Gemini reads every line, and the system checks that the items add up to the total, skips duplicate invoices, and compares each price with the last one paid. The owner gets a Telegram message listing price increases of 5% or more and any new products, and nothing is saved until he taps Save.",
+    tags: ["n8n", "Gemini API", "Data tables", "Telegram Bot API", "JavaScript"],
+    live: null
+  },
+  {
     title: "AI Recruitment Automation",
     slug: "ai-recruitment-automation",
     category: "ai",

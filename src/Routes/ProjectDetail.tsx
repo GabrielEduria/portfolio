@@ -148,7 +148,21 @@ const ProjectDetail = () => {
             )}
           </header>
 
-          {/* Photo carousel: slides by itself every 4s, pauses on hover, click a photo to open it fullscreen */}
+          {/* A project with a video shows the video; otherwise the photo carousel */}
+          {project.video ? (
+          <div className="mb-8 rounded-2xl overflow-hidden shadow-xl bg-neutral-900">
+            <video
+              key={project.slug}
+              src={project.video}
+              poster={project.image}
+              controls
+              playsInline
+              preload="metadata"
+              className="block w-full aspect-video"
+            />
+          </div>
+          ) : (
+          /* Photo carousel: slides by itself every 4s, pauses on hover, click a photo to open it fullscreen */
           <div className="mb-8 rounded-2xl overflow-hidden shadow-xl bg-neutral-900">
             <Swiper
               key={project.slug}
@@ -184,6 +198,7 @@ const ProjectDetail = () => {
               ))}
             </Swiper>
           </div>
+          )}
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-10">
             <section className="md:col-span-2">
