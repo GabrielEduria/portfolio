@@ -16,6 +16,19 @@ export const projectCategories = [
 
 export const projectCards = [
   {
+    title: "AI Customer Support Agent",
+    slug: "ai-customer-support-agent",
+    category: "ai",
+    year: "2026",
+    image: "/images/ai-customer-support-agent.png",
+    gallery: ["/images/ai-customer-support-agent.png"],
+    video: "/videos/support-agent-demo.mp4",
+    shortDescription: "An n8n chat agent that answers customers from the business's own FAQ and alerts the owner when it doesn't know",
+    fullDescription: "Customers ask questions in a chat and get an instant answer. Gemini replies using only the business's FAQ, so it doesn't make up prices or policies. When the FAQ has no answer, the agent says so, asks for the customer's contact details, and alerts the owner on Telegram. Every chat is saved to a log. Tested with sample questions, including attempts to trick it into giving free items.",
+    tags: ["n8n", "Gemini API", "AI Agent", "Data tables", "Telegram Bot API"],
+    live: null
+  },
+  {
     title: "Invoice Reader",
     slug: "invoice-reader",
     category: "ai",
